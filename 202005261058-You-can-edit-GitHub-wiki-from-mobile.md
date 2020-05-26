@@ -1,0 +1,1 @@
+Mobile Firefox works for [[202005261048 GitHub Wiki Easier Zettlekasten]].
