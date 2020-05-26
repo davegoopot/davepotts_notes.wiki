@@ -1,1 +1,1 @@
-Welcome to the davepotts_notes wiki!
+An attempt to implement the [[202005261053 zettlekasten note taking]]
