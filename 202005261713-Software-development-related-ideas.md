@@ -1,5 +1,7 @@
 [[202005261151 ALM Process for PowerPlatform Development]]
 
+[[202005271027 SPKL tool for automatically deploying Dyanamics CRM resources]]
+
 [[202005261714 azurechats.com resource for navigating all the Azure services]]
 
 [[202005261102 Svelt lightweight webframework]]
