@@ -5,3 +5,5 @@ An attempt to implement the [[202005261053 zettlekasten note taking]].
 [[202005261713 Software development related ideas]]
 
 [[202005262159 Productivity related ideas]]
+
+[[202005272236 Statistics related ideas]]
