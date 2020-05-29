@@ -2,6 +2,8 @@
 
 [[202005271027 SPKL tool for automatically deploying Dyanamics CRM resources]]
 
+[[202005291132 Dynamics CRM active layer above plugin stops plugin deployment]]
+
 [[202005261714 azurechats.com resource for navigating all the Azure services]]
 
 [[202005261102 Svelt lightweight webframework]]
