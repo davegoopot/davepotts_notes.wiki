@@ -7,3 +7,5 @@ An attempt to implement the [[202005261053 zettlekasten note taking]].
 [[202005262159 Productivity related ideas]]
 
 [[202005272236 Statistics related ideas]]
+
+[[202005312126 Maths related ideas]]
