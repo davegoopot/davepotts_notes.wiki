@@ -7,3 +7,5 @@
 [[202005280936 Restrict access to Azure API Manager using subscription keys]]
 
 [[202005282120 List of JavaScript libraries]]
+
+[[202005311420 Semantic HTML markup tags]]
