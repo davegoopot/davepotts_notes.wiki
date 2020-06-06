@@ -6,6 +6,10 @@
 
 [[202005301446 Environment variables in PowerPlatform solutions]]
 
+[[202006061125 Microsoft Centre of Excellence for managing PowerPlatform]]
+
+[[202006061126 PowerShell for interacting with the PowerPlatform]]
+
 
 
 Linked from: [[202005261713 Software development related ideas]]
